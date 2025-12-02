@@ -1,0 +1,26 @@
+# Python Artifacts
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+
+# Logs
+*.log
+
+# Feature
+screenshots/
+artifacts/
+
+# Reports
+allure-report/
+allure-results/
+reports/
