@@ -49,15 +49,16 @@ qabrains-behave-playwright-demo/
    git clone https://github.com/jenolva-automation/qabrains-behave-playwright-demo.git
 2. Install dependencies:
     pip install -r requirements.txt
-3. Set-up virtual enviroment:
+3. Install Chromium    
+4. Set-up virtual enviroment:
     python -m venv venv1
     venv/Scripts/activate
-4. Run tests with Allure reporting:
+5. Run tests with Allure reporting:
     *Install command line tool:
     npm install -g allure-commandline
     *Execute Behave tests with Allure formatter:
     behave features\login.feature -f allure_behave.formatter:AllureFormatter -o allure-results --no-capture
-5. Generate HTML report:
+6. Generate HTML report:
    allure generate allure-results --clean -o allure-report
-6. Open the report the report:
+7. Open the report the report:
     allure serve allure-results
